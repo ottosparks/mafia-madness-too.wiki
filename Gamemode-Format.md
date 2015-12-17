@@ -107,13 +107,15 @@ Temporary variables are also affected by prefixes:
 Temporary variables may be accessed in MMGM by using two percent symbols in a row, followed by the variable name:
 
 ```
-//Will set the gamemode variable "Ratio" to the current value of the temporary variable "copRatio"
+//Will set the gamemode variable "Ratio" to the value of the temporary variable "copRatio"
 Ratio %%copRatio
 ```
 
 This operation will replace `%%copRatio` with the current value of the `copRatio` variable. Because this is occurs as the gamemode is _loaded_, and not as it is _processed_, variables automatically handled and modified by the game **will not work as intended when referenced using this operation.** For instance, it is functionally impossible to set a gamemode variable to the current mafia role pot as shown here:
 ```
-//This will not work because mafRoles is modified by the game as the gamemode is processed, and the %% operator works as the gamemode is loaded. The result will be that CurrentRolePot is assigned to an empty value.
+//This will not work because mafRoles is modified by the game as the gamemode is processed,
+//and the %% operator works as the gamemode is loaded.
+//The result will be that CurrentRolePot is assigned to an empty value.
 CurrentRolePot %%mafRoles
 ```
 
