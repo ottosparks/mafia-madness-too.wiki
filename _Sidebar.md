@@ -1,1 +1,1 @@
-Meme?
+Welcome to the (in-progress) Mafia Madness (too) wiki! This wiki's purpose is to provide information to hosts and modders about the gamemode's functionality.
