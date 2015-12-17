@@ -82,16 +82,16 @@ CurrentRolePot %%mafRoles
 ```
 
 There are a few temporary variables automatically created by the gamemode system which may be useful, and should not be overwritten:
-* members : Contains the number of players in the current round
-* mafs : Contains the number of mafia players based on the mafia ratio (`MafRatio`)
-* innos : Contains the number of innocent (non-mafia) players (determined by the difference of members and mafs)
-* mafRoles : Contains the current list of mafia roles
-* innoRoles : Contains the current list of inno (non-mafia) roles
-* maf : Used as temporary storage for the `isMaf` flag
-* srcNum : Used as temporary storage for the number of players given by the `RatioVar` gamemode variable
-* ratioRand : Used as temporary storage for random number results from the `RatioAddRandom` functionality
-* groupMems : Used as temporary storage for the final number of players in a given sort group
-* rolePot : Used as temporary storage for roles from a sort group to be added to the final role list
-* ct[ROLEINITIALS] : Stores the current number of a certain role
+* **members** : Contains the number of players in the current round
+* **mafs** : Contains the number of mafia players based on the mafia ratio (`MafRatio`)
+* **innos** : Contains the number of innocent (non-mafia) players (determined by the difference of members and mafs)
+* **mafRoles** : Contains the current list of mafia roles
+* **innoRoles** : Contains the current list of inno (non-mafia) roles
+* **maf** : Used as temporary storage for the `isMaf` flag
+* **srcNum** : Used as temporary storage for the number of players given by the `RatioVar` gamemode variable
+* **ratioRand** : Used as temporary storage for random number results from the `RatioAddRandom` functionality
+* **groupMems** : Used as temporary storage for the final number of players in a given sort group
+* **rolePot** : Used as temporary storage for roles from a sort group to be added to the final role list
+* **ct[ROLEINITIALS]** : Stores the current number of a certain role
 
 **Note that all of these are created and used while processing the gamemode!**
