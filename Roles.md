@@ -1,7 +1,7 @@
 # Roles
 In Mafia Madness, "Roles" are special sets of abilities that are uniquely applied to participating players. Each person may get a different role during the game, and it is their job to explore and effectively use their role's special abilities to help their team succeed. There are four alignments, each with their own special roles. The players of each alignment must win by killing every other unaligned role.
 
---------------------------------------------------------------------------------------------------------------
+***
 
 ## Adding New Roles
 The process of adding new roles to the game is very simple, and allows a lot of room for user creativity. All roles in the game are found in the **Roles Folder**, which is located in **Gamemode_Mafia_Madness_Too/server/roles/**. 
@@ -30,14 +30,16 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
 
           letter = "OB";
 
+          // role colors. self explanatory 
           colour = "<color:666666>";
           namecolor = "0.4 0.4 0.4";
 
+          // booleans used to say whether this role is able to perform certain actions
           canAbduct = false;
           canCommunicate = false;
           canInvestigate = false;
           canImpersonate = false;
-          canObserve = true;
+          canObserve = true;                   // this boolean says that the observer is allowed to perform his special ability
 
           alignment = 3;
 
