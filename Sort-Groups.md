@@ -39,7 +39,7 @@ RolePot O
 RolePot V V V C C D
 ```
 
-### Mafia vs Inno Pots
+### Mafia vs Inno in MMGM
 
 An artifact of old Mafia Madness code is the hard distinction between mafia and innocent roles in gamemode sorting. It is necessary to indicate that a sort group is a mafia group through the `isMaf` flag:
 ```
@@ -53,3 +53,51 @@ ForceMinMembers 1
 ```
 
 In the background, the purpose of this distinction is to ensure that empty mafia spaces are always filled with a generic mafia role, and empty innocent spaces are always filled with a generic innocent role. This also relates to ensuring that mafia roles always appear first in the role list.
+
+An additional result of this distinction is the existence of the general mafia gamemode variables:
+* **MafRatio** : The ratio of mafia to innocents; standard MM value is 0.285714 (2 mafia for every 7 innocents)
+* **MinMaf** : Minimum number of mafia in the game
+* **MaxMaf** : Maximum number of mafia in the game
+
+## Ratio
+
+The potential size of a sort group, that is, the number of roles it will attempt to draw, is defined by two variables: `Ratio` and `RatioVar`. The ratio variable is a temporary variable name containing a numerical value which is multiplied by the ratio value in order to find the final size of the group, expressed by the formula `RatioVar * Ratio = Size`.
+
+Some examples of ratios:
+```
+[SortGroup6_]
+RolePot L AM S
+Ratio %%miscRatio (0.142857, 1/7)
+RatioVar members
+//With seven members, the size of this group would be one.
+//With fourteen members, it would have a size of two.
+//members * miscRatio = size
+//7 * (1 / 7) = 1
+//14 * (1 / 7) = 2
+```
+
+```
+[SortGroup1_]
+Condition %members > 3
+RolePot F
+Ratio 1
+RatioVar members
+//This will force a fingerprint expert to be put into the final role list.
+//The size of the group is always equal to the number of players.
+//Because the fingerprint expert can only be drawn once, the sort group only adds one role.
+//members * 1 = size
+//5 * 1 = 5
+//20 * 1 = 20
+```
+
+```
+[SortGroup10_]
+RolePot AL
+Ratio %%miscRatio (0.142857, 1/7)
+RatioVar innos
+//This group is designed so that the alarmist will only appear with more than seven innocents.
+//The size of the group is always below one until seven innocent slots exist, and so no role is added.
+//innos * miscRatio = size
+//5 * (1 / 7) = 0.71428 (rounds down to zero)
+//15 * (1 / 7) = 2.14285 (rounds down to two, but only one alarmist is in the pot)
+```
