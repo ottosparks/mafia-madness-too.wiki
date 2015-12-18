@@ -12,5 +12,7 @@ To add a new role into Mafia Madness, simply create a new file in the **Roles Fo
 
 This will ensure that your custom role is loaded into the game. Keep in mind it is imperative that you execute your custom roles _after_ the default ones, as the default roles contain base functions that must be referenced.
 
-## Scripting Custom Roles
+## Role Object
+
+All roles in Mafia Madness are loaded as script objects, and are constantly referenced by the game code, whether it be displaying the role information in-game or showing corpse information.
 
