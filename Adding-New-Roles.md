@@ -22,8 +22,8 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
           class = "MMRole";
 
           name = "Observer";
-          corpseName = "pesky rubberneck";
           displayName = "Observer"; 
+          corpseName = "pesky rubberneck";
 
           letter = "OB";
 
@@ -52,4 +52,10 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
 
 * **displayName** - the name that is displayed to the client. See _cop_variant.cs_ and _miller.cs_.
       
+* **corpseName** - the job description that is found on the corpse of the role object. 
 
+* **letter** - the role's initial, displayed in the role list. The role's information can be found by using the server command _/des [letter]_.
+
+* **colour** - the color of the role's display name.
+
+* **nameColour** - the color that will be applied to the player name of the respective role.
