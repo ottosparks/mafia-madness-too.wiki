@@ -30,7 +30,7 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
 
           letter = "OB";
 
-          colour = "<666666>";
+          colour = "<color:666666>";
           namecolor = "0.4 0.4 0.4";
 
           canAbduct = false;
@@ -40,6 +40,12 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
           canObserve = true;
 
           alignment = 3;
+
+          // helpText is displayed when the player spawns.
+          helpText = "\c4You are the <color:66666>Observer\c4. You are able to spectate people.";
+
+          // description is displayed when you type /des [letter]
+          description = "\c4The <color:666666>Observer\c4 is able to observe other people.";
 
       
 
