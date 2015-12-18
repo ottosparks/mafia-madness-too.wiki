@@ -2,4 +2,8 @@
 In Mafia Madness, "Roles" are special sets of abilities that are uniquely applied to participating players. Each person may get a different role during the game, and it is their job to explore and effectively use their role's special abilities to help their team succeed. There are four alignments, each with their own special roles. The players of each alignment must win by killing every other unaligned role.
 
 ## Adding New Roles
-The process of adding new roles to the game is very simple, and allows a lot of room for user creativity. All roles in the game are found in the Roles Folder, which is located in Gamemode_Mafia_Madness_Too/server/roles.
+The process of adding new roles to the game is very simple, and allows a lot of room for user creativity. All roles in the game are found in the **Roles Folder**, which is located in **Gamemode_Mafia_Madness_Too/server/roles/**. 
+
+To add a new role into Mafia Madness, simply create a new file in the Roles Folder and name it _[yourrolename].cs_. Then, open Main.cs, which is also located in the Roles Folder, and at the very bottom of the file, add a new line:
+
+`exec("./yourrolename.cs");`
