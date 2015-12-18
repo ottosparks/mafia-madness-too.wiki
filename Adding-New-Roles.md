@@ -7,6 +7,8 @@ For this documentation, we will be referring to the Custom Role as the Observer.
 
 This will ensure that the custom role is loaded into the game. Keep in mind it is imperative that you execute your custom roles _after_ the default ones, as the default roles contain base functions that must be referenced.
 
+***
+
 ## Role Object
 
 All roles in Mafia Madness are loaded as script objects, and are constantly referenced by the game code, whether it be displaying the role information in-game or showing corpse information. The role object syntax goes as follows (keep in mind extra values can be added to the object for the sake of custom functions):
@@ -43,6 +45,8 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
 
           // description is displayed when you type /des [letter]
           description = "\c4The <color:666666>Observer\c4 is able to observe other people.";
+       }
+    }
 
       
 
