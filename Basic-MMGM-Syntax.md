@@ -47,6 +47,12 @@ SomeVariable This
 SomeVariable PutBeforeThis
 ```
 
+Note also that this prefix will remain until changed; if you wish to remove the prefix you may do so by putting no contents within the square brackets:
+```
+//Remove the current variable prefix
+[]
+SortGroupCt 11
+```
 ## Temporary Variables
 
 MMGM also features a means of assigning and accessing temporary variables. Temporary variables can be used to store information such as role ratios, chances, or other values. To assign a temporary variable, you simply add a percent symbol in front of the variable name:
