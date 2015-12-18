@@ -3,3 +3,4 @@ Welcome to the (in-progress) Mafia Madness (too) wiki! This wiki's purpose is to
 * [[Home|]]  
 * [[Gamemode Format|Gamemode-Format]]  
     * [[Basic Syntax|Basic-MMGM-Syntax]]  
+    * [[Loading TorqueScript|Loading-Torquescript]]
