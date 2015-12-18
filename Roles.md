@@ -31,7 +31,7 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
           letter = "OB";
 
           colour = "<666666>";
-namecolor
+          namecolor = "0.4 0.4 0.4";
 
       
 
