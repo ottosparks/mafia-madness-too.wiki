@@ -172,7 +172,7 @@ Conditionals also contain a method to generate random numbers for comparison usi
 
 The `?` operation takes two values, a minimum and a maximum numerical value, in the order of `? [minimum] [maximum]`, and yields a random whole number between the given numbers. If the keyword `float` is added after the maximum value, then the operator will return a decimal value rather than a whole number.
 
-Alternatively, the `?` operator can simply be passed a `~` as the minimum value and nothing more (i.e. `? ~') in order to return a random number between zero and one. This can be useful for creating random probabilities.
+Alternatively, the `?` operator can simply be passed a `~` as the minimum value and nothing more (i.e. `? ~' ) in order to return a random number between zero and one. This can be useful for creating random probabilities.
 
 Some examples of the random operation in use:
 ```
