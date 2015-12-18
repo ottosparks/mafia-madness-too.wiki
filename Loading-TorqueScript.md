@@ -1,4 +1,4 @@
-Mafia Madness (too) is designed in such a way that most modifications _should not require users to modify their GameMode_Mafia_Madness_Too ZIP file._ Currently, this is made possible primarily through the use of the LOADCS request in MMGM. The LOADCS command allows gamemodes to load a TorqueScript file as the server is loading in order to load all required roles, functionality, or other code which does not exist in the base mod.
+Mafia Madness (too) is designed in such a way that most modifications _should not require users to modify their GameMode_Mafia_Madness_Too ZIP file._ Currently, this is made possible primarily through the use of the **LOADCS** request in MMGM. The LOADCS command allows gamemodes to load a TorqueScript file as the server is loading in order to load all required roles, functionality, or other code which does not exist in the base mod.
 
 The LOADCS request will load the given script in the same directory as the MMGM file. The format of the request is: `LOADCS [script name]`
 
