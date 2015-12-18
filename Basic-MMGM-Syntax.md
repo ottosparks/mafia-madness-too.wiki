@@ -95,3 +95,21 @@ There are a few temporary variables automatically created by the gamemode system
 * **ct[ROLEINITIALS]** : Stores the current number of a certain role
 
 **Note that all of these are created and used while processing the gamemode!**
+
+---
+
+## Conditionals
+
+Conditionals are used while processing certain gamemode variables in order to logically determine a boolean (true or false) value. Conditions consist of any number of logical comparisons compared together using "and" or "or."
+
+The logical operations supported in MMGM are:
+* **==** : Numerical equality, compares two values to check if they are _numerically_ equal
+* **!=**, **<>**, or **=/=** : Numerical inequality, compares two values to check if they are _numerically_ unequal
+* **<** : Less than, compares two values to check if the value on the left is less than the value on the right
+* **>** : Greater than, compares two values to check if the value on the left is greater than the value on the right
+* **<=** or **=<** : Less than or equal to, compares two values to check if the value on the left is less than or equal to the value on the right
+* **>=** or **=>** : Greater than or equal to, compares two values to check if the value on the left is greater than or equal to the value on the right
+* **$=** : Alphanumeric equality, compares two values to check if they are _alphanumerically_ equal (case-insensitive)
+* **=** : General equality, compares two values to check if they are alphanumerically or numerically equal.
+* **has** : Used to check if the value on the right is contained within the space-separated list to the left.
+* **contains** : Used to check if the string on the right is found within the string to the left (uses striPos, case-insensitive)
