@@ -102,6 +102,10 @@ There are a few temporary variables automatically created by the gamemode system
 
 Conditionals are used while processing certain gamemode variables in order to logically determine a boolean (true or false) value. Conditions consist of any number of logical comparisons compared together using "and" or "or."
 
+### Conditional Statements
+
+A conditional "statement" includes three parts: two values separated by a logical operation. The logical operation takes in the value on the left and the value on the right and yields the result, which will be either true or false.
+
 The logical operations supported in MMGM are:
 * **==** : Numerical equality, compares two values to check if they are _numerically_ equal
 * **!=**, **<>**, or **=/=** : Numerical inequality, compares two values to check if they are _numerically_ unequal
@@ -114,3 +118,68 @@ The logical operations supported in MMGM are:
 * **has** : Used to check if the value on the right is contained within the space-separated list to the left.
 * **contains** : Used to check if the string on the right is found within the string to the left (uses striPos, case-insensitive)
 * **not** : Put before an operator to _invert_ its result, so that a true result becomes false, and vice-versa.
+
+Some examples of conditional statements:
+
+```
+//Checks if the number of mafias is greater than one
+Condition %mafs > 1
+//Checks if a godfather role is currently present in the role list
+RoleCondition_S %ctG > 0
+//Checks if a cop role is currently present in the role list
+Condition %ctO > 0
+```
+
+### Compound Conditionals
+
+Compound conditionals are created when two or more conditional statements are compared together. To do this, one must simply separate the statements with commas and a corresponding comparison, as such:
+
+```
+val0 < val1, and val1 < val2, or val0 > val4
+```
+
+The only two valid logical comparisons are `and` and `or`. The `and` comparison can be substituted for `&&` or `&`. The `or` comparison is simply recognised as _any comparison that is not and_.
+
+Conditionals are connected in this manner _from left to right_, so the order of the above example would be as follows:
+
+```
+> val0 < val1
+True (val0 is less than val1)
+> val1 < val2
+False (val1 is not less than val2)
+> val0 < val1 (True) AND val1 < val2 (False)
+False (the two values are not both true)
+> val0 > val4
+True (val0 is greater than val4)
+> val0 < val1 < val2 (False) OR val0 > val4 (True)
+True (one of the values is true)
+```
+
+Be aware of this ordering when connecting three or more statements, as a misordered connection may yield unexpected results.
+
+Some examples of compound conditionals:
+
+```
+//Checks if either a reviver cultist or a cult leader exists in the current role pot
+Condition %ctRC > 0, or %ctCL > 0
+//Checks if there are more than three members and more than one mafia
+Condition %members > 3, and %mafs > 1
+```
+
+### Random Numbers
+
+Conditionals also contain a method to generate random numbers for comparison using the `?` operator. This operator may go in the place of a value in a conditional statement.
+
+The `?` operation takes two values, a minimum and a maximum numerical value, in the order of `? [minimum] [maximum]`, and yields a random whole number between the given numbers. If the keyword `float` is added after the maximum value, then the operator will return a decimal value rather than a whole number.
+
+Alternatively, the `?` operator can simply be passed a `~` as the minimum value and nothing more (i.e. `? ~') in order to return a random number between zero and one. This can be useful for creating random probabilities.
+
+Some examples of the random operation in use:
+```
+//Checks if there are at least three mafia and if a random whole number between zero and one is equal to zero
+RoleCondition_V %mafs >= 3, or ? 0 1 == 1
+//Checks if a random number between zero and one is less than the probability value for a cultist to appear (0.5)
+Condition ? ~ < %cultistChance
+//Functionally identical to the above, using the float keyword instead
+Condition ? 0 1 float < %cultistChance
+```
