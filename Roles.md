@@ -4,6 +4,6 @@ In Mafia Madness, "Roles" are special sets of abilities that are uniquely applie
 ## Adding New Roles
 The process of adding new roles to the game is very simple, and allows a lot of room for user creativity. All roles in the game are found in the **Roles Folder**, which is located in **Gamemode_Mafia_Madness_Too/server/roles/**. 
 
-To add a new role into Mafia Madness, simply create a new file in the **Roles Folder** and name it _yourrolename.cs_. Then, open Main.cs, which is also located in the **Roles Folder**, and at the very bottom of the file, add a new line:
+To add a new role into Mafia Madness, simply create a new file in the **Roles Folder** and name it **_yourrolename.cs_**. Then, open Main.cs, which is also located in the **Roles Folder**, and at the very bottom of the file, add a new line:
 
 `exec("./yourrolename.cs");`
