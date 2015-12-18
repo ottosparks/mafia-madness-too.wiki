@@ -31,9 +31,6 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
           namecolor = "0.4 0.4 0.4";
 
           canAbduct = false;
-          canCommunicate = false;
-          canInvestigate = false;
-          canImpersonate = false;
           canObserve = true;
 
           alignment = 3;
@@ -59,3 +56,7 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
 * **colour** - the color of the role's display name.
 
 * **nameColour** - the color that will be applied to the player name of the respective role.
+
+* **canAbduct** - a custom boolean used to specify whether this role is capable of using the abductor's ability. Keep in mind that it is optional to include this in the object. If it is not present, the game will automatically set it to _false_.
+
+* **canObserve** - another custom boolean, this time used to specify whether this role is capable of using the observer's ability. Since this is the observer role, it will be set to true to ensure that it is able to use the special ability. Again, keep in mind that this is purely optional, and will be registered as _false_ by default when omitted. 
