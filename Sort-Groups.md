@@ -1,4 +1,4 @@
-Sort groups are at the heart of the MMGM format. They outline the behaviour of the gamemode, telling the game which roles to use, and how to use them. Sort groups are always processed sequentially, beginning at zero, and there is no set limit to how many sort groups a gamemode may contain.
+**Sort groups** are at the heart of the MMGM format. They outline the behaviour of the gamemode, telling the game which roles to use, and how to use them. Sort groups are always processed sequentially, beginning at zero, and there is no set limit to how many sort groups a gamemode may contain.
 
 Sort groups are created through gamemode variable array SortGroup[index, variable]:
 ```
@@ -28,7 +28,7 @@ SortGroupCt 11
 
 ## Role Pots
 
-Sort groups can be thought of as "decks" from which roles are drawn and added to the final "hand" of roles. From that hand, roles are distributed to the players. As such, sort groups **must** have a role pot; a sort group with an empty role pot will simply be skipped during processing. The role pot is just a list of roles that a sort group may add into the final role list, given by the roles' initials:
+Sort groups can be thought of as "decks" from which roles are drawn and added to the final "hand" of roles. From that hand, roles are distributed to the players. As such, sort groups **must** have a **role pot**; a sort group with an empty role pot will simply be skipped during processing. The **role pot** is just a list of roles that a sort group may add into the final role list, given by the roles' initials:
 
 ```
 //A role pot containing the miller, amnesiac, and spy roles.
