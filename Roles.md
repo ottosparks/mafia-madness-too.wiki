@@ -16,21 +16,21 @@ This will ensure that the custom role is loaded into the game. Keep in mind it i
 
 All roles in Mafia Madness are loaded as script objects, and are constantly referenced by the game code, whether it be displaying the role information in-game or showing corpse information. The role object syntax goes as follows (keep in mind extra values can be added to the object for the sake of custom functions):
 
-`      $MM::LoadedRole_Observer = true;
+    $MM::LoadedRole_Observer = true;
 
-if(!isObject(MMRole_Observer))
-[
-   new scriptObject(MMRole_Observer)
-   [
-      class = "MMRole";
+    if(!isObject(MMRole_Observer))
+    {
+       new scriptObject(MMRole_Observer)
+       {
+          class = "MMRole";
 
-      name = "Observer";
-      corpseName = "pesky rubberneck";
-      displayName = "Observer";
+          name = "Observer";
+          corpseName = "pesky rubberneck";
+          displayName = "Observer";
 
-      letter = "OB";
+          letter = "OB";
 
-      colour = "<666666>";==
+          colour = "<666666>";==
 
       
 
