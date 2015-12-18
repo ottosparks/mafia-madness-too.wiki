@@ -5,3 +5,5 @@ Welcome to the (in-progress) Mafia Madness (too) wiki! This wiki's purpose is to
     * [[Basic Syntax|Basic-MMGM-Syntax]]
     * [[Sort Groups|Sort-Groups]]  
     * [[Loading TorqueScript|Loading-Torquescript]]
+* Roles
+    * [[Adding New Roles|Adding-New-Roles]]
