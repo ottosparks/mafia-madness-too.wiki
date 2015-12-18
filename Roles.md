@@ -6,15 +6,15 @@ In Mafia Madness, "Roles" are special sets of abilities that are uniquely applie
 ## Adding New Roles
 The process of adding new roles to the game is very simple, and allows a lot of room for user creativity. All roles in the game are found in the **Roles Folder**, which is located in **Gamemode_Mafia_Madness_Too/server/roles/**. 
 
-To add a new role into Mafia Madness, simply create a new file in the **Roles Folder** and name it **_yourrolename.cs_**. Then, open Main.cs, which is also located in the **Roles Folder**, and at the very bottom of the file, add a new line:
+For this documentation, we will be referring to the Custom Role as the Observer. To add this new role into Mafia Madness, simply create a new file in the **Roles Folder** and name it **_observer.cs_**. Then, open _**Main.cs**_, which is also located in the **Roles Folder**, and at the very bottom of the file, add a new line:
 
-**`exec("./yourrolename.cs");                                                                        `**
+**`exec("./observer.cs");`**
 
-This will ensure that your custom role is loaded into the game. Keep in mind it is imperative that you execute your custom roles _after_ the default ones, as the default roles contain base functions that must be referenced.
+This will ensure that the custom role is loaded into the game. Keep in mind it is imperative that you execute your custom roles _after_ the default ones, as the default roles contain base functions that must be referenced.
 
 ## Role Object
 
 All roles in Mafia Madness are loaded as script objects, and are constantly referenced by the game code, whether it be displaying the role information in-game or showing corpse information. In order to create a role object, we will start off:
 
-
+`$MM::LoadedRole_Observer = true;`
 
