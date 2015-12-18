@@ -21,32 +21,35 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
        {
           class = "MMRole";
 
-          name = "Observer";                   // the name as handled by the gamemode
+          name = "Observer";
           corpseName = "pesky rubberneck";
-          displayName = "Observer";            // the name as displayed to the client (see cop variant and miller)
+          displayName = "Observer"; 
 
           letter = "OB";
 
-          // role colors. self explanatory 
           colour = "<color:666666>";
           namecolor = "0.4 0.4 0.4";
 
-          // booleans used to say whether this role is able to perform certain actions
           canAbduct = false;
           canCommunicate = false;
           canInvestigate = false;
           canImpersonate = false;
-          canObserve = true;                   // this boolean says that the observer is allowed to perform his special ability
+          canObserve = true;
 
           alignment = 3;
 
-          // helpText is displayed when the player spawns.
           helpText = "\c4You are the <color:66666>Observer\c4. You are able to spectate people.";
 
-          // description is displayed when you type /des [letter]
           description = "\c4The <color:666666>Observer\c4 is able to observe other people.";
        }
     }
 
+* **$MM::LoadedRole_Observer** - boolean that tells the gamemode whether the role is loaded. In most circumstances, this should be set to _true_.
+
+* **class** - tells the game engine that the object is an MMRole.
+
+* **name** - the official name of the role object. This will be processed under all necessary functions.
+
+* **displayName** - the name that is displayed to the client. See _cop_variant.cs_ and _miller.cs_.
       
 
