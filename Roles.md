@@ -19,9 +19,9 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
 `$MM::LoadedRole_Observer = true;
 
 if(!isObject(MMRole_Observer))
-{
+[
    new scriptObject(MMRole_Observer)
-   {
+   [
       class = "MMRole";
 
       name = "Observer";
