@@ -30,7 +30,7 @@ if(!isObject(MMRole_Observer))
 
       letter = "OB";
 
-      colour = "<666666>";
+      colour = "<666666>";==
 
       
 
