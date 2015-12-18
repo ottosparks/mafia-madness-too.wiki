@@ -16,7 +16,7 @@ This will ensure that the custom role is loaded into the game. Keep in mind it i
 
 All roles in Mafia Madness are loaded as script objects, and are constantly referenced by the game code, whether it be displaying the role information in-game or showing corpse information. The role object syntax goes as follows (keep in mind extra values can be added to the object for the sake of custom functions):
 
-$MM::LoadedRole_Doctor = true;
+```$MM::LoadedRole_Doctor = true;
 
 $MM::DocHealRange = 12;
 
@@ -53,5 +53,5 @@ if(!isObject(MMRole_Doctor))
                            "\c4The ability requires you to get close to your target, so be careful as people may mistake you for an Abductor!" NL 
                            "\c4The Doctor will get a message when someone tries to abduct the target. Good luck!";
     };
-}
+}```
 
