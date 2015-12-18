@@ -41,6 +41,7 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
        }
     }
 
+
 * **$MM::LoadedRole_Observer** - boolean that tells the gamemode whether the role is loaded. In most circumstances, this should be set to _true_.
 
 * **class** - tells the game engine that the object is a member of the _MMRole_ class. Vital for all role-specific functionality.
