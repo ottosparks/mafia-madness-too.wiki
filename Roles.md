@@ -14,7 +14,43 @@ This will ensure that the custom role is loaded into the game. Keep in mind it i
 
 ## Role Object
 
-All roles in Mafia Madness are loaded as script objects, and are constantly referenced by the game code, whether it be displaying the role information in-game or showing corpse information. In order to create a role object, we will start off:
+All roles in Mafia Madness are loaded as script objects, and are constantly referenced by the game code, whether it be displaying the role information in-game or showing corpse information. The role object syntax goes as follows (keep in mind extra values can be added to the object for the sake of custom functions):
 
-`$MM::LoadedRole_Observer = true;`
+`$MM::LoadedRole_Doctor = true;
 
+$MM::DocHealRange = 12;
+
+if(!isObject(MMRole_Doctor))
+{
+    new ScriptObject(MMRole_Doctor)
+    {
+        class = "MMRole";
+        
+        name = "Doctor";
+        corpseName = "altruistic clinician";
+        displayName = "Doctor";
+        
+        letter = "DC";
+        
+        colour = "<color:55ffcc>";
+        nameColour = "0.33 1.0 0.8";
+        
+        canAbduct = false;
+        canInvestigate = false;
+        canImpersonate = false;
+        canCommunicate = false;
+        canHeal = true;
+        
+        alignment = 0;
+      
+        helpText =         "\c4You are also the <color:55ffcc>Doctor\c4! You can right click someone once per night to make them immune to one bullet or abduction." NL 
+                           "\c4Your special ability is best used on Innocents with special powers, like the Cop or Fingerprint Expert." NL 
+                           "\c4Your ability requires you to get close to your target, so be careful as people may mistake you for an Abductor!" NL 
+                           "\c4You will get a message when someone tries to abduct the target. Good luck!";
+        
+        description =      "\c4The <color:66ffcc>Doctor\c4 can right click someone once per night to make them immune to one bullet and an abduction attempt." NL 
+                           "\c4Its special ability is best used on Innocents with special powers, like the Cop or Fingerprint Expert." NL 
+                           "\c4The ability requires you to get close to your target, so be careful as people may mistake you for an Abductor!" NL 
+                           "\c4The Doctor will get a message when someone tries to abduct the target. Good luck!";
+    };
+}`
