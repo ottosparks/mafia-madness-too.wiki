@@ -8,4 +8,4 @@ To add a new role into Mafia Madness, simply create a new file in the **Roles Fo
 
 `exec("./yourrolename.cs");`
 
-This will ensure that your custom role is loaded into the game. 
+This will ensure that your custom role is loaded into the game. Keep in mind it is imperative that you execute your custom roles _after_ the default ones, as the default roles contain base functions that must be referenced.
