@@ -113,3 +113,4 @@ The logical operations supported in MMGM are:
 * **=** : General equality, compares two values to check if they are alphanumerically or numerically equal.
 * **has** : Used to check if the value on the right is contained within the space-separated list to the left.
 * **contains** : Used to check if the string on the right is found within the string to the left (uses striPos, case-insensitive)
+* **not** : Put before an operator to _invert_ its result, so that a true result becomes false, and vice-versa.
