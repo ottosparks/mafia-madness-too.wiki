@@ -24,14 +24,22 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
        {
           class = "MMRole";
 
-          name = "Observer";
+          name = "Observer";                   // the name as handled by the gamemode
           corpseName = "pesky rubberneck";
-          displayName = "Observer";
+          displayName = "Observer";            // the name as displayed to the client (see cop variant and miller)
 
           letter = "OB";
 
           colour = "<666666>";
           namecolor = "0.4 0.4 0.4";
+
+          canAbduct = false;
+          canCommunicate = false;
+          canInvestigate = false;
+          canImpersonate = false;
+          canObserve = true;
+
+          alignment = 3;
 
       
 
