@@ -61,3 +61,9 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
 * **canAbduct** - a custom boolean used to specify whether this role is capable of using the abductor's ability. Keep in mind that it is optional to include this in the object. If it is not present, the game will automatically set it to _false_.
 
 * **canObserve** - another custom boolean, this time used to specify whether this role is capable of using the observer's ability. Since this is the observer role, it will be set to true to ensure that it is able to use the special ability. Again, keep in mind that this is purely optional, and will be registered as _false_ by default when omitted. 
+
+* **alignment** - the default alignment of the role. The possible role alignments go as follows:
+                      1 - Innocent
+                      2 - Mafia
+                      3 - Neutral
+                      4 - Cult
