@@ -5,7 +5,7 @@ The roles in Mafia Madness use scripts to control their unique abilities. It is 
 
 ## Contents
 The following is a list of content blocks by role letter. Click the letter to navigate to the corresponding block.
-* [A Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List/)                    
+* [A Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-a)                    
 * B Roles
 * C Roles
 * D Roles
