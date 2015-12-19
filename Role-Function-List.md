@@ -3,7 +3,7 @@ The roles in Mafia Madness use scripts to control their unique abilities. It is 
 
 ***
 
-## Function Dump
+### Role Dump A
 * **Abductor**
     * **MM_getAbductionPos()** - returns the dumpster location, or dumping ground for abducted bodies.
     * **MMRole::MM_getCanAbduct()** - returns whether the role can abduct. _UNPARENTED_.
@@ -24,3 +24,5 @@ The roles in Mafia Madness use scripts to control their unique abilities. It is 
     * **serverCmdTakeRole(%this)** - server command used to take the role of the held body.
     * **GameConnection::MM_isAmnesiac(%this)** - returns whether the conditions are correct for taking roles. _UNPARENTED._
     * **GameConnection::MM_RememberRole(%this,%role)** - handles the taking of roles, as well as the conversion to different alignments. _UNPARENTED._
+
+### Role Dump B
