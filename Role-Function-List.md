@@ -19,3 +19,8 @@ The roles in Mafia Madness use scripts to control their unique abilities. It is 
     * **GameConnection::MM_cultRecruit(%this,%src)** - adds a check for cult protection to the default cult recruitment function. Will break out of recruitment if the client is protected. _PARENTED._
     * **MinigameSO::onDay(%this)** - clears the protection status of players when the new day is loaded. _PARENTED._
     * **MMRole::onCleanup(%this,%mini,%client)** - handles the cleanup of the role. _PARENTED._
+
+* **Amnesiac**
+    * **serverCmdTakeRole(%this) - server command used to take the role of the held body.
+    * **GameConnection::MM_isAmnesiac(%this)** - returns whether the conditions are correct for taking roles. _UNPARENTED._
+    * **GameConnection::MM_RememberRole(%this,%role)** - handles the taking of roles, as well as the conversion to different alignments. _UNPARENTED._
