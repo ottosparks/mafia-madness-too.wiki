@@ -6,7 +6,7 @@ The roles in Mafia Madness use scripts to control their unique abilities. It is 
 ## Function Dump
 * **Abductor**
     * **MM_getAbductionPos()** - returns the dumpster location, or dumping ground for abducted bodies.
-    * **MMRole::MM_getCanAbduct()** - returns whether the role can abduct. _UNPARENTED_
-    * **GameConnection::MM_canAbduct(%this)** - returns whether the conditions are correct for an abduction. _UNPARENTED_
-    * **Player::MM_Abduct(%this,%mini,%obj)** - handles the abduction of a player. Teleports the player to the dumpster location and kills him. _UNPARENTED_
+    * **MMRole::MM_getCanAbduct()** - returns whether the role can abduct. _UNPARENTED_.
+    * **GameConnection::MM_canAbduct(%this)** - returns whether the conditions are correct for an abduction. _UNPARENTED_.
+    * **Player::MM_Abduct(%this,%mini,%obj)** - handles the abduction of a player. Teleports the player to the dumpster location and kills him. _UNPARENTED_.
     * **MMRole::onTrigger(%this, %mini, %client, %obj, %slot, %val)** - checks if the player is right-clicking. If all conditions are true, then the right clicked player will be successfully abducted. _PARENTED._
