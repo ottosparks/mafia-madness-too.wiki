@@ -11,3 +11,11 @@ The roles in Mafia Madness use scripts to control their unique abilities. It is 
     * **Player::MM_Abduct(%this,%mini,%obj)** - handles the abduction of a player. Teleports the player to the dumpster location and kills him. _UNPARENTED_.
     * **MMRole::onTrigger(%this,%mini,%client,%obj,%slot,%val)** - checks if the player is right-clicking. If all conditions are true, then the right clicked target will be successfully abducted. _PARENTED._
     * **MMRole::onCleanup(%this,%mini,%client)** - handles the cleanup of the role. _PARENTED._
+
+* **Alarmist**
+    * **serverCmdStopRecruit(%this,%a0,%a1,%a2,%a3,%a4,%a5)** - server command used to stop a player from being recruited.
+    * **GameConnection::MM_caStopRecruit(%this)** - returns whether the conditions are correct for stopping recruitment. _UNPARENTED_.
+    * **MinigameSO::MM_clearCultProtections(%this)** - clears all protections on players when called. _UNPARENTED_.
+    * **GameConnection::MM_cultRecruit(%this,%src)** - adds a check for cult protection to the default cult recruitment function. Will break out of recruitment if the client is protected. _PARENTED._
+    * **MinigameSO::onDay(%this)** - clears the protection status of players when the new day is loaded. _PARENTED._
+    * **MMRole::onCleanup(%this,%mini,%client)** - handles the cleanup of the role. _PARENTED._
