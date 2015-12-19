@@ -1,4 +1,4 @@
-# Adding New Roles
+# Adding Roles
 The process of adding new roles to the game is very simple, and allows a lot of room for user creativity. All roles in the game are found in the **Roles Folder**, which is located in **Gamemode_Mafia_Madness_Too/server/roles/**. 
 
 For this documentation, we will be referring to the Custom Role as the Observer. To add this new role into Mafia Madness, simply create a new file in the **Roles Folder** and name it **_observer.cs_**. Then, open _**Main.cs**_, which is also located in the **Roles Folder**, and at the very bottom of the file, add a new line:
