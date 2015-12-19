@@ -45,3 +45,13 @@ The following is a list of content blocks by role letter. Click the letter to na
 ### Role Dump B
 * **Boom Guy**
     * **MMRole_BoomGuy::onTrigger(%this,%mini,%client,%obj,%slot,%val)** - spawns an explosion whenever the boom guy presses their space button. _PARENTED._
+
+* **Bubble Buddy**
+    * **GameConnection::MM_canBubble(%this)** - returns whether the conditions are correct for using bubbles. _UNPARENTED._
+    * **StaticShape::bubbleIn(%this,%col,%size,%opacity,%time,%steps,%prog)** - handles the expansion of the bubble when it is activated. _UNPARENTED._
+    * **StaticShape::fadeOut(%this,%col,%start,%time,%steps,%del,%prog)** - handles the fading of the bubble after it is activated. _UNPARENTED._
+    * **Player::MM_ActivateBubble(%this)** - handles the bubble's activation. _UNPARENTED._
+    * **MMRole::onAssign(%this,%mini,%client)** - assignment of a bubble buddy into the role system. _PARENTED._
+    * **MMRole::onCleanup(%this,%mini,%client)** - handles the cleanup of the role. _PARENTED._
+    * **Player::damage(%this,%obj,%pos,%amt,%type)** - adds a check for activating the bubble. If the player is damaged and they are the bubble buddy, their bubble will activate. _PARENTED._
+    * **MMRole::onDeath(%this,%mini,%client,%srcObj,%srcClient,%damageType,%loc)** - handles the bubble's fade if the bubble buddy is killed, or kills them when the bubble has deactivated. _PARENTED._
