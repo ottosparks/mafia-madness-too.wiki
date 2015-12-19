@@ -5,8 +5,7 @@ The roles in Mafia Madness use scripts to control their unique abilities. It is 
 
 ## Contents
 The following is a list of content blocks by role letter. Click the letter to navigate to the corresponding block.
-* A
-* B
+* A                     * B
 * C
 * D
 * F
