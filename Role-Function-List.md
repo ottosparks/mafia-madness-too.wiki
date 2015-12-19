@@ -12,6 +12,7 @@ The roles in Mafia Madness use scripts to control their unique abilities. It is 
     * **MMRole::onTrigger(%this,%mini,%client,%obj,%slot,%val)** - checks if the player is right-clicking. If all conditions are true, then the right clicked target will be successfully abducted. _PARENTED._
     * **MMRole::onCleanup(%this,%mini,%client)** - handles the cleanup of the role. _PARENTED._
 
+
 * **Alarmist**
     * **serverCmdStopRecruit(%this,%a0,%a1,%a2,%a3,%a4,%a5)** - server command used to stop a player from being recruited.
     * **GameConnection::MM_caStopRecruit(%this)** - returns whether the conditions are correct for stopping recruitment. _UNPARENTED_.
