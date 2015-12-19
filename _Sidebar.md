@@ -7,3 +7,4 @@ Welcome to the (in-progress) Mafia Madness (too) wiki! This wiki's purpose is to
     * [[Loading TorqueScript|Loading-Torquescript]]
 * Roles
     * [[Adding New Roles|Adding-New-Roles]]
+    * [[Role Function List|Role-Function-List]]
