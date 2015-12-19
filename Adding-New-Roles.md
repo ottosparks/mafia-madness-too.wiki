@@ -45,7 +45,7 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
 * **$MM::LoadedRole_Observer** - boolean that tells the gamemode whether the role is loaded. In most circumstances, this should be set to _true_.
 * **class** - tells the game engine that the object is a member of the _MMRole_ class. Vital for all role-specific functionality.
 * **name** - the official name of the role object. This will be processed under all necessary functions.
-* **displayName** - the name that is displayed to the client. See _cop_variant.cs_ and _miller.cs_.
+* **displayName** - the name that is displayed to the client. See _cop_variants.cs_ and _miller.cs_.
 * **corpseName** - the job description that is found on the corpse of the role object. 
 * **letter** - the role's initial, displayed in the role list. The role's information can be found by using the server command _/des [letter]_.
 * **colour** - the color of the role's display name.
