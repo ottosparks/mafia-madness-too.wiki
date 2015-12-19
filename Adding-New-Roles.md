@@ -57,5 +57,6 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
     * 2 - Mafia
     * 3 - Neutral
     * 4 - Cult
+These 
 * **helpText** - the text that is displayed when the player spawns as their respective role.
 * **description** - similar to helpText, this is the text that is displayed when a player types /des [letter] for the respective role.
