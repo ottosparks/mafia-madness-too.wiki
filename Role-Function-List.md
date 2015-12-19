@@ -6,19 +6,19 @@ The roles in Mafia Madness use scripts to control their unique abilities. It is 
 ## Contents
 The following is a list of content blocks by role letter. Click the letter to navigate to the corresponding block.
 * [A Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-a)                    
-* B Roles
-* C Roles
-* D Roles
-* F Roles
-* G Roles
-* H Roles
-* I Roles
-* J Roles
-* M Roles
-* R Roles
-* S Roles
-* T Roles
-* V Roles
+* [B Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-b)
+* [C Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-c)
+* [D Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-d)
+* [F Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-f)
+* [G Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-g)
+* [H Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-h)
+* [I Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-i)
+* [J Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-j)
+* [M Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-m)
+* [R Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-r)
+* [S Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-s)
+* [T Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-t)
+* [V Roles](https://github.com/ottosparks/mafia-madness-too/wiki/Role-Function-List#role-dump-v)
 
 ### Role Dump A
 * **Abductor**
