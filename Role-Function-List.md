@@ -3,6 +3,22 @@ The roles in Mafia Madness use scripts to control their unique abilities. It is 
 
 ***
 
+## Contents
+* A
+* B
+* C
+* D
+* F
+* G
+* H
+* I
+* J
+* M
+* R
+* S
+* T
+* V
+
 ### Role Dump A
 * **Abductor**
     * **MM_getAbductionPos()** - returns the dumpster location, or dumping ground for abducted bodies.
