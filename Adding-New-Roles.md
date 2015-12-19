@@ -52,10 +52,10 @@ All roles in Mafia Madness are loaded as script objects, and are constantly refe
 * **nameColour** - the color that will be applied to the player name of the respective role.
 * **canAbduct** - a custom boolean used to specify whether this role is capable of using the abductor's ability. _Keep in mind that it is optional to include this in the object. If it is not present, the game will automatically set it to false_.
 * **canObserve** - another custom boolean, this time used to specify whether this role is capable of using the observer's ability. Since this is the observer role, it will be set to true to ensure that it is able to use the special ability. _Again, keep in mind that this is purely optional, and will be registered as false by default when omitted_. 
-* **alignment** - the default alignment of the role. Keep in mind that custom alignments can also be created. The default role alignments go as follows (see cultist.cs for information on how to add custom alignments):
+* **alignment** - the default alignment of the role. Keep in mind that custom alignments can also be created. The default role alignments go as follows (see _cultist.cs_ for information on how to add custom alignments):
     * 1 - Innocent
     * 2 - Mafia
     * 3 - Neutral (MMT Custom)
     * 4 - Cult (MMT Custom)
 * **helpText** - the text that is displayed when the player spawns as their respective role.
-* **description** - similar to helpText, this is the text that is displayed when a player types /des [letter] for the respective role.
+* **description** - similar to helpText, this is the text that is displayed when a player types _/des [letter]_ for the respective role.
