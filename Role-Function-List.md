@@ -44,4 +44,4 @@ The following is a list of content blocks by role letter. Click the letter to na
 
 ### Role Dump B
 * **Boom Guy**
-    * ** MMRole_BoomGuy::onTrigger(%this,%mini,%client,%obj,%slot,%val)** - spawns an explosion whenever the boom guy presses their space button. _PARENTED._
+    * **MMRole_BoomGuy::onTrigger(%this,%mini,%client,%obj,%slot,%val)** - spawns an explosion whenever the boom guy presses their space button. _PARENTED._
