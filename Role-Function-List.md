@@ -43,3 +43,5 @@ The following is a list of content blocks by role letter. Click the letter to na
     * **GameConnection::MM_RememberRole(%this,%role)** - handles the taking of roles, as well as the conversion to different alignments. _UNPARENTED._
 
 ### Role Dump B
+* **Boom Guy**
+    * ** MMRole_BoomGuy::onTrigger(%this,%mini,%client,%obj,%slot,%val)** - spawns an explosion whenever the boom guy presses their space button. _PARENTED._
